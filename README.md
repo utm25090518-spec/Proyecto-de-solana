@@ -2,7 +2,7 @@
 Proyecto
 use anchor_lang::prelude::*;
 
-declare_id!("11111111111111111111111111111111");
+declare_id!("783LeNcc3mMpgZR4h6unRjHKGF7GqQJgrZQiAGKAP82a");
 
 #[program]
 pub mod votacion {
